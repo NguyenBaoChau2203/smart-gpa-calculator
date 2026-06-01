@@ -4,11 +4,11 @@
 
 **Ứng dụng tính điểm trung bình học kỳ hệ 10 dành cho sinh viên đại học**
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/username/smart-gpa-calculator/ci.yml?branch=main&style=flat-square&logo=github)](https://github.com/username/smart-gpa-calculator/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/NguyenBaoChau2203/smart-gpa-calculator/ci.yml?branch=main&style=flat-square&logo=github)](https://github.com/NguyenBaoChau2203/smart-gpa-calculator/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/Version-1.0.0-green.svg?style=flat-square)](https://github.com/username/smart-gpa-calculator/releases)
-[![Stars](https://img.shields.io/github/stars/username/smart-gpa-calculator?style=flat-square&logo=github)](https://github.com/username/smart-gpa-calculator/stargazers)
-[![Forks](https://img.shields.io/github/forks/username/smart-gpa-calculator?style=flat-square&logo=github)](https://github.com/username/smart-gpa-calculator/network/members)
+[![Version](https://img.shields.io/badge/Version-1.0.0-green.svg?style=flat-square)](https://github.com/NguyenBaoChau2203/smart-gpa-calculator/releases)
+[![Stars](https://img.shields.io/github/stars/NguyenBaoChau2203/smart-gpa-calculator?style=flat-square&logo=github)](https://github.com/NguyenBaoChau2203/smart-gpa-calculator/stargazers)
+[![Forks](https://img.shields.io/github/forks/NguyenBaoChau2203/smart-gpa-calculator?style=flat-square&logo=github)](https://github.com/NguyenBaoChau2203/smart-gpa-calculator/network/members)
 
 <br />
 
@@ -18,14 +18,13 @@
 
 <br />
 
-<!-- Thay thế bằng ảnh chụp giao diện thực tế của bạn -->
 <!-- Desktop Screenshot -->
-<img src="https://via.placeholder.com/1200x800/1e293b/ffffff?text=Desktop+Screenshot" alt="Desktop Screenshot" width="80%" />
+<img src="docs/desktop.png" alt="Desktop Screenshot" width="80%" />
 
 <br /><br />
 
 <!-- Mobile Screenshot -->
-<img src="https://via.placeholder.com/400x700/1e293b/ffffff?text=Mobile+Screenshot" alt="Mobile Screenshot" width="30%" />
+<img src="docs/mobile.png" alt="Mobile Screenshot" width="30%" />
 
 </div>
 
@@ -75,7 +74,7 @@
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/username/smart-gpa-calculator.git
+git clone https://github.com/NguyenBaoChau2203/smart-gpa-calculator.git
 cd smart-gpa-calculator
 
 # 2. Cài đặt dependencies
@@ -239,6 +238,6 @@ SOFTWARE.
 
 **Được tạo với ❤️ bởi Smart GPA Calculator Team**
 
-[![GitHub followers](https://img.shields.io/github/followers/username?style=social)](https://github.com/username)
+[![GitHub followers](https://img.shields.io/github/followers/NguyenBaoChau2203?style=social)](https://github.com/NguyenBaoChau2203)
 
 </div>
